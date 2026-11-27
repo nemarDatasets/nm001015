@@ -1,0 +1,14 @@
+{
+  "TaskName": "bodyparts",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 656.019,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 99,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}
