@@ -8,10 +8,11 @@
     "Peter Janssen"
   ],
   "EthicsApprovals": [
-    "We obtained ethical approval (study number s53126) for conducting microelectrode recordings using the Utah array in patients with epilepsy. The study protocol (s53126) was approved by the local ethical committee (Ethische Commissie Onderzoek UZ/KU Leuven). The study was carried out in accordance with the principles of the Declaration of Helsinki, the principles of good clinical practice, and all applicable regulatory requirements set by the Federal Agency for Medicines and Health Products (FAGG). Written informed consent was obtained from the patients on the evening prior to their surgery. (biorxiv_jats:10.1101/2024.02.09.579107)"
+    "We obtained ethical approval (study number s53126) for conducting microelectrode recordings using the Utah array in patients with epilepsy. The study protocol (s53126) was approved by the local ethical committee (Ethische Commissie Onderzoek UZ/KU Leuven). The study was carried out in accordance with the principles of the Declaration of Helsinki, the principles of good clinical practice, and all applicable regulatory requirements set by the Federal Agency for Medicines and Health Products (FAGG). Written informed consent was obtained from the patients on the evening prior to their surgery."
   ],
   "ReferencesAndLinks": [
     "https://datadryad.org/dataset/doi:10.5061/dryad.2v6wwpzz0",
+    "https://doi.org/10.1073/pnas.2408871121",
     "https://doi.org/10.1101/2024.02.09.579107"
   ],
   "SourceDatasets": [
@@ -20,5 +21,11 @@
       "DOI": "doi:10.5061/dryad.2v6wwpzz0"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework (re-conversion 2026-11-28)",
+      "Description": "The lfpA field of each source trial was written epoch by epoch to BrainVision (IEEE float32), values as stored; no filtering, re-referencing or resampling."
+    }
+  ]
 }

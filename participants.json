@@ -1,0 +1,8 @@
+{
+  "species": {
+    "Description": "Species of the participant"
+  },
+  "group": {
+    "Description": "Clinical group as described in the source publication (two epilepsy surgery patients)"
+  }
+}

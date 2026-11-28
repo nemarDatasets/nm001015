@@ -1,0 +1,23 @@
+{
+  "TaskName": "categorbodies",
+  "TaskDescription": "Visual stimulus presentation experiment 'Categorbodies' of Garcia Ramirez et al. (PNAS 2024); source file Categorbodies/PatientP1/Session1_MUA.pkl.",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "Manufacturer": "Blackrock Neurotech",
+  "ManufacturersModelName": "Neuroport",
+  "iEEGReference": "n/a",
+  "RecordingType": "epoched",
+  "EpochLength": 0.801,
+  "RecordingDuration": 961.2,
+  "iEEGPlacementScheme": "96-channel Utah array implanted in human visual cortex, in or near the extrastriate body area",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 96,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 0
+}

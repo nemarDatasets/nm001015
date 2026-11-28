@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Seconds from the start of this file (epochs are stored back to back). See onset_marks for what the onset marks.",
+    "Units": "s"
+  },
+  "onset_marks": {
+    "Description": "stimulus_onset: the photodiode-detected stimulus onset, placed using the source start/photoEvents fields (only where the source start/stop span equals the stored LFP length). epoch_start: the source start/stop span does not equal the stored LFP length, so the position of the stimulus inside the epoch cannot be derived and the onset is the first sample of the epoch."
+  },
+  "duration": {
+    "Description": "Not provided by the source"
+  },
+  "trial_type": {
+    "Description": "Stimulus name (source field current_stimul_name)"
+  },
+  "epoch": {
+    "Description": "1-based index of the source trial this event belongs to"
+  },
+  "epoch_onset": {
+    "Description": "Start of the epoch within this file",
+    "Units": "s"
+  },
+  "session_epoch_start": {
+    "Description": "Start of the epoch on the recording-session clock (source field start, converted from ms)",
+    "Units": "s"
+  },
+  "session_stimulus_onset": {
+    "Description": "Stimulus onset on the recording-session clock (source field photoEvents, converted from ms)",
+    "Units": "s"
+  },
+  "answer": {
+    "Description": "Source field answer: correct (1) or incorrect (0)"
+  }
+}

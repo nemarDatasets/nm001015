@@ -1,2 +1,5 @@
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC0-1.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: Re-converted from the source as epoched data: the first conversion concatenated the 801-sample trials and labelled the result continuous.
+  - 2026-11-28: File labels corrected: `acq-MUA`/`acq-SUA` (source file names) removed, because the stored signal is the LFP field, not unit activity.
+  - 2026-11-28: Amplitude unit set to n/a (not stated by the source); epoch markers and per-epoch source timing added; README rewritten from the source.
