@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Fine-grained neural coding of bodies and body parts in human visual cortex",
+  "description": "Local field potentials recorded with 96-channel Utah arrays implanted in or near the extrastriate body area of two epilepsy surgery patients while they viewed images of bodies, body parts and control stimuli. Data are stored as 801-sample epochs at 1000 Hz per electrode in BrainVision format, converted from the trial-cut Dryad release accompanying the PNAS 2024 paper. The dataset supports study of fine-grained neural coding of bodies and body parts in human visual cortex.",
+  "methods_description": "Intracortical LFP recordings were made with a Blackrock Neuroport system from Utah arrays in two epilepsy patients viewing body, body part and control images. Each source trial's LFP (801 samples at 1000 Hz) was written unchanged as consecutive epochs, with no filtering, re-referencing or resampling. Spike times are not included.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Peter Janssen": {
       "orcid": "0000-0002-8463-5577",
@@ -13,6 +18,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial recordings"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "extrastriate body area"
+    },
+    {
+      "term": "body perception"
+    },
+    {
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.2v6wwpzz0",
@@ -22,7 +54,7 @@
     {
       "identifier": "10.1101/2024.02.09.579107",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001015",
@@ -33,18 +65,20 @@
       "identifier": "https://nemar.org/dataset/nm001015",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1073/pnas.2408871121",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Fine-grained neural coding of bodies and body parts in human visual cortex",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "2.85 GB (31 files)"
+    "2.85 GB (44 files)"
   ],
   "formats": [
     ".eeg",
@@ -54,31 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Intracranial recordings from human visual cortex, collected with Utah microelectrode arrays in patients with epilepsy, used to study how bodies and body parts are neurally represented. The dataset supports analyses of fine-grained neural coding of body-related visual stimuli. It is a BIDS-formatted iEEG release of the data originally deposited on Dryad.",
-  "methods_description": "Microelectrode recordings were obtained with Utah arrays in patients with epilepsy. Written informed consent was given and the study was approved by the KU Leuven/UZ Leuven ethics committee (s53126).",
-  "keywords": [
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "Utah array"
-    },
-    {
-      "term": "microelectrode recordings"
-    },
-    {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
-    },
-    {
-      "term": "body perception"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    }
-  ],
-  "source_hash": "4b8dfb2be080885abde0d02b6faab1bc579d07434849c8966b90a025ac569c3a"
+  "source_hash": "43afde6d0c50390d517d58a5f4c07b8395bb6d4d27bcdefe07682093d3658432"
 }
