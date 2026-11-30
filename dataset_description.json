@@ -27,5 +27,6 @@
       "Name": "nemar-digestion-framework (re-conversion 2026-11-28)",
       "Description": "The lfpA field of each source trial was written epoch by epoch to BrainVision (IEEE float32), values as stored; no filtering, re-referencing or resampling."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001015"
 }
