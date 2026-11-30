@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Fine-grained neural coding of bodies and body parts in human visual cortex",
-  "description": "Local field potentials recorded with 96-channel Utah arrays implanted in or near the extrastriate body area of two epilepsy surgery patients while they viewed images of bodies, body parts and control stimuli. Data are stored as 801-sample epochs at 1000 Hz per electrode in BrainVision format, converted from the trial-cut Dryad release accompanying the PNAS 2024 paper. The dataset supports study of fine-grained neural coding of bodies and body parts in human visual cortex.",
-  "methods_description": "Intracortical LFP recordings were made with a Blackrock Neuroport system from Utah arrays in two epilepsy patients viewing body, body part and control images. Each source trial's LFP (801 samples at 1000 Hz) was written unchanged as consecutive epochs, with no filtering, re-referencing or resampling. Spike times are not included.",
+  "description": "Local field potentials recorded with 96-channel Utah arrays implanted in or near the extrastriate body area of two epilepsy surgery patients. Recordings were made while the patients viewed images of bodies, body parts and control stimuli. The data are stored as trial-cut epochs (801 samples at 1000 Hz) converted to BrainVision format from the original Dryad release, and support analysis of fine-grained neural coding of bodies and body parts in human visual cortex.",
+  "methods_description": "Recordings were made with a Blackrock Neuroport system using 96-channel Utah arrays in two epilepsy surgery patients viewing body, body part and control images. The lfpA field of each source trial (801 samples at 1000 Hz) was written unchanged as consecutive epochs in BrainVision float32 format, with no filtering, re-referencing or resampling. Spike times are not included.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,7 @@
   },
   "keywords": [
     {
-      "term": "intracranial recordings"
+      "term": "intracortical recording"
     },
     {
       "term": "local field potential"
@@ -35,14 +35,10 @@
       "term": "body perception"
     },
     {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+      "term": "visual cortex"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "epilepsy"
     }
   ],
   "related_identifiers": [
@@ -83,10 +79,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "43afde6d0c50390d517d58a5f4c07b8395bb6d4d27bcdefe07682093d3658432"
+  "source_hash": "6daba4e178ae64aa58a6496094b8838cff618b83e9f7caa41116d4d531d4e946"
 }
