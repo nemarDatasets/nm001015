@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Fine-grained neural coding of bodies and body parts in human visual cortex",
-  "description": "Local field potentials recorded with 96-channel Utah arrays implanted in or near the extrastriate body area of two epilepsy surgery patients. Patients viewed images of bodies, body parts and control stimuli. The data are stored as epoched 801-sample segments at 1000 Hz, converted from the trial-cut Dryad release accompanying a PNAS 2024 paper on neural coding of bodies and body parts in human visual cortex.",
-  "methods_description": "Intracortical microelectrode recordings were made with Utah arrays and a Blackrock Neuroport system during visual presentation of body, body part and control images. Each source trial's LFP (801 samples at 1000 Hz per electrode) was written unchanged as an epoch to BrainVision format, with no filtering, re-referencing or resampling. Spike times are not included.",
+  "description": "Local field potentials recorded with 96-channel Utah arrays implanted in or near the extrastriate body area of two epilepsy surgery patients while they viewed images of bodies, body parts and control stimuli. The data are stored as epoched LFP segments (801 samples at 1000 Hz per electrode) in BrainVision format, converted from the trial-cut Dryad release accompanying the PNAS 2024 paper. Spike times are not included.",
+  "methods_description": "Intracortical microelectrode recordings were made with 96-channel Utah arrays and a Blackrock Neuroport system during visual presentation of body, body part and control images. Each source trial's LFP array was written unchanged as an epoch, with no filtering, re-referencing or resampling. Tasks correspond to the source experiment folders.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,24 +20,24 @@
   },
   "keywords": [
     {
+      "term": "intracortical recordings"
+    },
+    {
       "term": "local field potentials"
     },
     {
       "term": "Utah array"
     },
     {
-      "term": "intracortical recording"
-    },
-    {
       "term": "extrastriate body area"
-    },
-    {
-      "term": "body perception"
     },
     {
       "term": "Visual Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+    },
+    {
+      "term": "body perception"
     },
     {
       "term": "Epilepsy",
@@ -89,5 +89,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f14077bd3442eb66084051f00885be554595ec1579c25272840ea8f00309c58c"
+  "source_hash": "ea9111bc25a9dbd210dd2d60c019b077be92e0c72bfbfc1cf89071c618b2f36d"
 }
