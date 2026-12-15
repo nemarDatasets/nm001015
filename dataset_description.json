@@ -18,7 +18,8 @@
   "SourceDatasets": [
     {
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.2v6wwpzz0",
-      "DOI": "doi:10.5061/dryad.2v6wwpzz0"
+      "DOI": "10.5061/dryad.2v6wwpzz0",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
